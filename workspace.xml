@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4ae96495-59f3-467e-8344-7ce53b740225" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../B.Tech. Open Elective 1 _3rd Year VI Semester 2024-25 (1).pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Basics/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Basics/src/datatypes/Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Basics/src/datatypes/Test.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Basics/src/datatypes/testString.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Basics/src/datatypes/testString.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CSS/Style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CSS/T pic.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CSS/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Common Non-Credit  Courses V &amp; VI semester 2024-25.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../D resume.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../EDITABLE RESUME 2.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/bin/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Project/bin/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/bin/src/main/java/in/tusharprabhu/chatapp/ChatAppApplication.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/bin/src/main/java/in/tusharprabhu/chatapp/config/WebSocketConfig.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/bin/src/main/java/in/tusharprabhu/chatapp/config/WebSocketEventListener.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/bin/src/main/java/in/tusharprabhu/chatapp/controller/ChatController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/bin/src/main/java/in/tusharprabhu/chatapp/model/ChatMessage.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/bin/src/main/resources/static/images/space.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/bin/src/test/java/in/tusharprabhu/chatapp/ChatAppApplicationTests.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Project/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/src/main/java/in/tusharprabhu/chatapp/ChatAppApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/src/main/java/in/tusharprabhu/chatapp/config/WebSocketConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/src/main/java/in/tusharprabhu/chatapp/config/WebSocketEventListener.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/src/main/java/in/tusharprabhu/chatapp/controller/ChatController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/src/main/java/in/tusharprabhu/chatapp/model/ChatMessage.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/Project/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/src/main/resources/static/css/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/Project/src/main/resources/static/css/main.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/src/main/resources/static/images/space.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/src/main/resources/static/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Project/src/main/resources/static/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/src/main/resources/static/js/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/Project/src/main/resources/static/js/main.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project/src/test/java/in/tusharprabhu/chatapp/ChatAppApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Report.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Slack.lnk" beforeDir="false" afterPath="$PROJECT_DIR$/../Slack.lnk" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../T resume.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tanuj Java/src/com/tanujjava/project/test.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Tanuj Java/src/com/tanujjava/project/test.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../html/T pic.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../html/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../html/index2.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../html/index3.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../html/index4.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../html/index5.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../html/index6.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../html/index7.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../html/index8.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../html/index9.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/Compiler Design ( Unit -2).pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/Compiler Design (Unit - 1).pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/Compiler Design quantum.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/Compiler Design(Unit -3).pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/New Doc 05-08-2025 13.59.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/New Doc 05-08-2025 14.04.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/New Doc 05-08-2025 14.11.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/RESUME 1111.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/SE(SOFTWARE ENGINEERING) ALL UNIT BY MULTI ATOMS.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/Software Engineering Unit - 1.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/Software Engineering Unit - 2.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/T resume.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/TK resume.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/software Engineering Unit 3.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/software engineer unit 5.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../notes/software engineering unit -4.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../syllbus.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../t pic.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../training/06-02-2025/day 1.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../weather/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../weather/script.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../weather/style.css" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/Project" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="36uvn7hM9sqBJaxO7kfAv3kTZRm" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ChatAppApplication.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="ChatAppApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="in.Kuldeep.chatapp.ChatAppApplication" />
+      <module name="chat-app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="in.Kuldeep.chatapp.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ChatAppApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4ae96495-59f3-467e-8344-7ce53b740225" name="Changes" comment="" />
+      <created>1765869444005</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1765869444005</updated>
+    </task>
+    <servers />
+  </component>
+</project>
